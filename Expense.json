@@ -1,0 +1,20 @@
+[
+    {
+        "amount": 500,
+        "category": "Food",
+        "description": "Breakfast",
+        "date": "2026-04-25"
+    },
+    {
+        "amount": 700,
+        "category": "Shopping",
+        "description": "Nike",
+        "date": "2026-04-25"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "description": "Dinner",
+        "date": "2026-04-25"
+    }
+]
